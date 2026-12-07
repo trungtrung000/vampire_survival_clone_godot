@@ -20,3 +20,4 @@ GAME DESIGN VAMPIRE SURVIVAL CLONERole: Game Designer (Gameplay, System & Balanc
 4. TIẾN TRÌNH
      Cứ mỗi 3 level của, độ khó tăng lên bằng cách thay đổi loại quái và bổ sung chỉ số
      
+link demo: https://votientrung.itch.io/uitie207
